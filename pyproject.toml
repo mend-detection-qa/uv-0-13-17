@@ -1,0 +1,14 @@
+[project]
+name = "uv-tls-index-probe"
+version = "0.1.0"
+description = "Probe: uv.toml tls-ca-store + explicit named index + pinned source"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "requests>=2.32,<3",
+    "markupsafe>=3.0,<4",
+]
+
+# The named index "pytorch-cpu" is declared in uv.toml (not here).
+# Sources are project-level and only valid in pyproject.toml.
+[tool.uv.sources]
+markupsafe = { index = "pytorch-cpu" }
