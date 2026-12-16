@@ -1,0 +1,10 @@
+# uv 0.13.17: choose which CA stores uv trusts for TLS to indexes.
+# Documented for uv.toml; "system" + "bundled" trusts both.
+tls-ca-store = ["system", "bundled"]
+
+# Explicit named index: only used by packages that select it via
+# [tool.uv.sources] in pyproject.toml. PyPI stays the default index.
+[[index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
