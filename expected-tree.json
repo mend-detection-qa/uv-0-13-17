@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-16T22:03:54.153302+00:00",
+  "packages": {
+    "certifi": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "pypi",
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2025.8.3"
+    },
+    "charset-normalizer": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "pypi",
+        "url": "https://pypi.org/simple"
+      },
+      "version": "3.4.3"
+    },
+    "idna": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "pypi",
+        "url": "https://pypi.org/simple"
+      },
+      "version": "3.10"
+    },
+    "markupsafe": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "private-index",
+      "source_detail": {
+        "declared_in": "uv.toml",
+        "explicit": true,
+        "index_name": "pytorch-cpu",
+        "type": "private",
+        "url": "https://download.pytorch.org/whl/cpu"
+      },
+      "version": "3.0.2"
+    },
+    "requests": {
+      "dependencies": [
+        "certifi",
+        "charset-normalizer",
+        "idna",
+        "urllib3"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "pypi",
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2.32.5"
+    },
+    "urllib3": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "pypi",
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2.5.0"
+    }
+  },
+  "pm": "uv",
+  "pm_version_tested": "0.13.17",
+  "project_metadata": {
+    "extras": {},
+    "groups": [
+      "main"
+    ],
+    "optional_groups": [],
+    "python_constraint": ">=3.12,<3.13"
+  },
+  "root": {
+    "dependencies": [
+      "markupsafe",
+      "requests"
+    ],
+    "name": "uv-tls-index-probe",
+    "version": "0.1.0"
+  },
+  "schema_version": "1.0",
+  "source_file": "/opt/qa-detection-agents/output/_call-d91d643d17aa/uv/source-index-override-20261216-220051/pyproject.toml",
+  "warnings": [
+    "markupsafe is pinned to the explicit index pytorch-cpu declared in uv.toml, not in pyproject.toml",
+    "uv.lock was hand-authored offline: sdist/wheel URLs and hashes are omitted and versions are unverified against the indexes",
+    ".venv is a PEP 832 redirect file (-> .venvs/probe), not a directory"
+  ]
+}
